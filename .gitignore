@@ -6,4 +6,4 @@
 
 # Excel / Word lock files (e.g. ~$Workbook.xlsx)
 ~$*
-config.bat
+.env
